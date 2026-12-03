@@ -12,6 +12,7 @@
 /^(.+\.)?churchcenteronline\.com$/i
 /^(.+\.)?cincinnatizoo\.org$/i
 /^(.+\.)?citi\.com$/i
+/^(.+\.)?cloudflare\.com$/i
 /^(.+\.)?cloudimperiumgames\.com$/i
 /^(.+\.)?coachoutlet\.com$/i
 /^(.+\.)?creditkarma\.com$/i
