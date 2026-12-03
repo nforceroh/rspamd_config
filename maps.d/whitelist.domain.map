@@ -58,6 +58,7 @@
 /^(.+\.)?pphosted\.com$/i
 /^(.+\.)?privacy\.com$/i
 /^(.+\.)?radon\.com$/i
+/^(.+\.)?resend\.com$/i
 /^(.+\.)?rockauto\.com$/i
 /^(.+\.)?rr\.com$/i
 /^(.+\.)?rxorder\.walgreens\.com$/i
